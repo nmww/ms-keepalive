@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-01T14:56:14Z",
-  "updated_at_local": "2026-12-01 14:56:22",
-  "run_id": "46673112238",
+  "updated_at": "2026-12-02T12:52:24Z",
+  "updated_at_local": "2026-12-02 12:52:35",
+  "run_id": "46885481192",
   "source": "github-actions",
   "total": 26,
-  "ok": 23,
+  "ok": 22,
   "waking": 0,
-  "bad": 3,
+  "bad": 4,
   "results": [
     {
       "name": "小工具平台",
@@ -83,8 +83,8 @@
     {
       "name": "OurClass 课堂积分",
       "url": "https://modeai-ourclass.ms.show/",
-      "code": "200",
-      "status": "online"
+      "code": "500",
+      "status": "bad"
     },
     {
       "name": "SRT 白板手绘动画",
