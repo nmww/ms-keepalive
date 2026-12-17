@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-17T04:39:37Z",
-  "updated_at_local": "2026-12-17 04:39:45",
-  "run_id": "49977404188",
+  "updated_at": "2026-12-17T11:26:50Z",
+  "updated_at_local": "2026-12-17 11:27:17",
+  "run_id": "50041993150",
   "source": "github-actions",
   "total": 26,
-  "ok": 22,
+  "ok": 21,
   "waking": 0,
-  "bad": 4,
+  "bad": 5,
   "results": [
     {
       "name": "小工具平台",
@@ -47,8 +47,8 @@
     {
       "name": "AI 绘画",
       "url": "https://modeai-huaxuezhong.ms.show/",
-      "code": "200",
-      "status": "online"
+      "code": "401",
+      "status": "bad"
     },
     {
       "name": "语音聊天屋",
