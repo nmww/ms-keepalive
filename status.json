@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31T03:24:46Z",
-  "updated_at_local": "2026-12-31 03:24:54",
-  "run_id": "52893602593",
+  "updated_at": "2026-12-31T11:55:53Z",
+  "updated_at_local": "2026-12-31 11:56:09",
+  "run_id": "52960104926",
   "source": "github-actions",
   "total": 26,
-  "ok": 22,
+  "ok": 20,
   "waking": 0,
-  "bad": 4,
+  "bad": 6,
   "results": [
     {
       "name": "小工具平台",
@@ -47,8 +47,8 @@
     {
       "name": "AI 绘画",
       "url": "https://modeai-huaxuezhong.ms.show/",
-      "code": "200",
-      "status": "online"
+      "code": "401",
+      "status": "bad"
     },
     {
       "name": "语音聊天屋",
@@ -149,8 +149,8 @@
     {
       "name": "紫微斗数排盘",
       "url": "https://modeai-ziwei-doushu.ms.show/",
-      "code": "200",
-      "status": "online"
+      "code": "403",
+      "status": "bad"
     },
     {
       "name": "TOTP 两步验证演示",
