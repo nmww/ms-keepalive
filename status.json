@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-01T01:11:45Z",
-  "updated_at_local": "2027-01-01 01:12:00",
-  "run_id": "53067312826",
+  "updated_at": "2027-01-01T09:18:19Z",
+  "updated_at_local": "2027-01-01 09:18:35",
+  "run_id": "53118308557",
   "source": "github-actions",
   "total": 26,
-  "ok": 20,
+  "ok": 21,
   "waking": 0,
-  "bad": 6,
+  "bad": 5,
   "results": [
     {
       "name": "小工具平台",
@@ -35,8 +35,8 @@
     {
       "name": "安全文件快递柜",
       "url": "https://modeai-sharebox.ms.show/",
-      "code": "409",
-      "status": "bad"
+      "code": "200",
+      "status": "online"
     },
     {
       "name": "万能表单 QuickForm",
